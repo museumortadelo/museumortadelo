@@ -50,7 +50,7 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
 .hero p{font-size:clamp(18px,2vw,21px);max-width:34em;margin:0 0 1.4em}
 .hero .tag{display:inline-block;background:var(--k);color:var(--y);font-weight:800;padding:4px 12px;border-radius:6px;margin-bottom:18px;font-size:15px}
 .hero figure{margin:0;position:relative}
-.hero figure img{border:3px solid var(--k);border-radius:18px;box-shadow:10px 10px 0 var(--k);aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero figure img{border:3px solid var(--k);border-radius:18px;box-shadow:10px 10px 0 var(--k);aspect-ratio:4/3;object-fit:cover;width:100%}
 .hero figcaption{position:absolute;left:-12px;bottom:22px;background:#fff;border:3px solid var(--k);border-radius:14px;padding:8px 14px;font-weight:700;font-size:14px;max-width:70%;box-shadow:4px 4px 0 var(--k)}
 .hero .free{font-weight:800;margin-left:14px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero figure{max-width:420px}}
@@ -63,16 +63,39 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
 <a class="btn" href="#visites">Demana una visita</a><span class="free">Entrada gratuïta</span>
 </div>
 <figure>
-<img src="img/mortadelo-carto.jpg" alt="Figura de cartró de Mortadelo d'1,40 metres davant les prestatgeries del museu">
-<figcaption>Mortadelo d'1,40 m, de cartró, fet per a les llibreries</figcaption>
+<img src="img/sala/portada.jpg" alt="Figura de cartró de Mortadelo d'1,40 metres a la sala del museu, davant una paret de maó amb revistes de Clever &amp; Smart">
+<figcaption>Mortadelo d'1,40 m et rep a la sala del museu</figcaption>
 </figure>
 </div></header>
+
+<style>
+#sala{background:var(--k);color:#fff;padding-block:clamp(28px,4vw,48px)}
+#sala .top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between;margin-bottom:18px}
+#sala h2{color:var(--y);margin:0}
+#sala .top p{margin:0;color:#e8e2d2;max-width:36em}
+.tira{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.tira a{flex:0 0 min(78vw,520px);scroll-snap-align:start;display:block}
+.tira img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:3px solid var(--y)}
+.tira a{text-decoration:none}.tira small{display:block;margin-top:6px;font-size:14px;color:#e8e2d2}
+#sala .more{margin-top:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#sala .btn{background:var(--y);color:var(--k)}
+</style>
+<section id="sala" class="band"><div class="wrap">
+<div class="top"><h2>La sala</h2><p>Parets de pedra i de maó, vitrines plenes de figures i cartells de totes les pel·lícules. Fes-hi una ullada abans de venir.</p></div>
+<div class="tira" id="tira">
+<a href="galeria.html#1"><img src="img/sala/t/sala-01.jpg" alt="Vista general de la sala del museu amb vitrines a banda i banda"><small>La sala, de cap a cap</small></a>
+<a href="galeria.html#2"><img src="img/sala/t/sala-02.jpg" alt="Perspectiva de la sala amb figures de cartró a sobre de les vitrines" loading="lazy"><small>L'Ofèlia i el Súper vigilen les vitrines</small></a>
+<a href="galeria.html#4"><img src="img/sala/t/sala-04.jpg" alt="Paret de pedra amb els cartells de les pel·lícules de Mortadelo i Filemón" loading="lazy"><small>La paret del cinema</small></a>
+<a href="galeria.html#7"><img src="img/sala/t/sala-07.jpg" alt="Vitrines amb col·leccions de clauers, pins, tazos i bitllets" loading="lazy"><small>Clauers, pins, tazos, bitllets…</small></a>
+</div>
+<div class="more"><a class="btn" href="galeria.html">Veure tota la galeria</a><span>14 fotos de la sala</span></div>
+</div></section>
 
 <style>
 #museu .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 #museu p{max-width:36em}
 .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.pics img{border:3px solid var(--line);border-radius:14px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.pics img{border:3px solid var(--line);border-radius:14px;aspect-ratio:1/1;object-fit:cover;width:100%}
 .pics small{display:block;font-size:14px;color:var(--soft);margin-top:6px}
 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:3px solid var(--line);margin-top:clamp(32px,4vw,56px)}
 .nums div{padding:18px 16px 6px 0}
@@ -82,14 +105,14 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
 </style>
 <section id="museu" class="band"><div class="wrap">
 <div>
-<h2>Una casa plena de TIA</h2>
+<h2>Un museu ple de TIA</h2>
 <p>El museu és una col·lecció particular, reunida durant anys i exposada a Cassà de la Selva. Hi ha de tot: àlbums i revistes de Bruguera, publicacions de mig món, joguines, material escolar, calendaris, cartells de cinema, regals promocionals de galetes i refrescos, autògrafs i originals.</p>
 <p>Cada peça està catalogada amb la seva fitxa: què és, qui la va fer, de quin any és i d'on ve. La visita és una manera de passejar per més de seixanta anys d'història del còmic i de la cultura popular a través dels agents més desastrosos de la T.I.A.</p>
 <p>Algunes prestatgeries i caixes estan fetes a mà, folrades amb vinyetes de còmic, per guardar-hi les col·leccions de revistes.</p>
 </div>
 <div class="pics">
-<figure style="margin:0"><img src="img/estanteria-bruguera.jpg" alt="Prestatgeria artesanal folrada amb vinyetes, amb el rètol de Bruguera i llibres d'Ibáñez"><small>Prestatgeria artesanal amb llibres de Bruguera</small></figure>
-<figure style="margin:0"><img src="img/caixa-retapats.jpg" alt="Caixa folrada de còmics amb els retapats de Bruguera i Ediciones B"><small>Caixa feta a mà per als retapats</small></figure>
+<figure style="margin:0"><img src="img/sala/t/sala-13.jpg" alt="Figures grans de Mortadelo, Filemón i Rompetechos sobre una prestatgeria folrada de vinyetes" loading="lazy"><small>Prestatgeries folrades de vinyetes, fetes a mà</small></figure>
+<figure style="margin:0"><img src="img/sala/t/sala-11.jpg" alt="Prestatgeria amb vitrines plena de col·leccions i revistes" loading="lazy"><small>La biblioteca, col·lecció per col·lecció</small></figure>
 </div>
 </div>
 <div class="wrap nums">

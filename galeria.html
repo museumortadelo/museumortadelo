@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeria de la sala · Museu Mortadelo</title>
+<meta name="claude:search" content="Galeria de fotos de la sala d'un museu particular de Mortadelo i Filemón: vitrines, figures, cartells de cinema i prestatgeries. Les fotos es poden veure a pantalla completa i passar-les una a una.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15120c);--ink:light-dark(#141414,#f5efe0);--soft:light-dark(#5a554b,#bdb5a2);--y:#ffd23f;--r:#d62828;--k:#141414}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0 0 .3em;font-size:clamp(40px,7vw,72px)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--y);color:var(--k);border-bottom:3px solid var(--k)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;font-size:24px;margin-right:auto}
+nav b a{text-decoration:none}
+nav .links a{text-decoration:none;font-weight:800;font-size:15px;padding:6px 0}
+nav .links a:hover{text-decoration:underline;text-decoration-thickness:3px}
+@media(max-width:700px){nav .links{display:flex;gap:16px;overflow-x:auto;width:100%}nav .links a{flex:none}}
+</style>
+<nav><div class="wrap">
+<b><a href="index.html">Museu Mortadelo</a></b>
+<div class="links"><a href="index.html#museu">El museu</a> <a href="index.html#peces">Peces destacades</a> <a href="index.html#mural">El mural</a> <a href="index.html#visites">Visites</a></div>
+</div></nav>
+
+<style>
+header{background:var(--k);color:#fff}
+header p{margin:0;max-width:40em;color:#e8e2d2}
+header a.back{display:inline-block;margin-bottom:14px;color:var(--y);font-weight:800;text-decoration:none}
+header h1{color:var(--y)}
+</style>
+<header class="band"><div class="wrap">
+<a class="back" href="index.html#sala">← Tornar a l'inici</a>
+<h1>La sala del museu</h1>
+<p>Vitrines, figures, cartells i prestatgeries plenes de Mortadelo. Toca una foto per veure-la a pantalla completa.</p>
+</div></header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.grid button{all:unset;cursor:pointer;display:block;border-radius:12px;overflow:hidden;border:3px solid var(--k);background:#222}
+.grid img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .2s}
+.grid button:hover img{transform:scale(1.03)}
+.grid button:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+</style>
+<main class="band"><div class="wrap"><div class="grid" id="grid"></div></div></main>
+
+<style>
+#lb{position:fixed;inset:0;z-index:20;background:#0a0a0a;display:none;flex-direction:column}
+#lb.on{display:flex}
+#lb .bar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;color:#fff;font-weight:800}
+#lb .bar button,#lb .nav button{all:unset;cursor:pointer;min-width:44px;min-height:44px;display:grid;place-items:center;border-radius:50%;background:var(--y);color:var(--k);font-size:22px;font-weight:800}
+#lb .slides{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+#lb .slides::-webkit-scrollbar{display:none}
+#lb .slides figure{flex:0 0 100%;margin:0;scroll-snap-align:center;display:grid;place-items:center;padding:8px}
+#lb .slides img{max-height:calc(100vh - 140px);width:auto;max-width:100%;object-fit:contain;border-radius:8px}
+#lb .nav{display:flex;justify-content:center;gap:24px;padding:10px 0 16px}
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Foto a pantalla completa">
+<div class="bar"><span id="cnt"></span><button type="button" id="tanca" aria-label="Tanca">✕</button></div>
+<div class="slides" id="slides"></div>
+<div class="nav"><button type="button" id="ant" aria-label="Foto anterior">‹</button><button type="button" id="seg" aria-label="Foto següent">›</button></div>
+</div>
+
+<style>
+footer{background:var(--y);color:var(--k);border-top:3px solid var(--k)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:end}
+footer b{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;font-size:30px;display:block}
+footer p{margin:0;font-size:15px;max-width:40em}
+</style>
+<footer class="band"><div class="wrap">
+<div><b>Museu Mortadelo</b><p>Cassà de la Selva (Gironès) · info@museumortadelo.com</p></div>
+<p>Mortadelo y Filemón © Herederos de Francisco Ibáñez / Penguin Random House Grupo Editorial. Web d'una col·lecció particular, sense ànim de lucre.</p>
+</div></footer>
+
+<script data-goatcounter="https://museumortadelo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+{
+const fotos=[
+ 'Vista general de la sala, amb vitrines a banda i banda',
+ 'Perspectiva de la sala amb figures de cartró sobre les vitrines',
+ 'La sala vista des de l\'entrada',
+ 'La paret de pedra amb els cartells de les pel·lícules',
+ 'Cartells dels festivals i de les pel·lícules, amb jocs i trencaclosques a sota',
+ 'Cartell del Saló del Còmic i expositor de Bruguera',
+ 'Vitrines de col·leccions: clauers, pins, tazos, bitllets i titelles',
+ 'Vitrines plenes de figures, material escolar i joguines',
+ 'Vitrines amb peces de tota mena',
+ 'Vitrines i figures grans a la sala',
+ 'Prestatgeria amb col·leccions, vídeos i revistes',
+ 'Ninots de Mortadelo i revistes de tot el món',
+ 'Figures grans sobre una prestatgeria folrada de vinyetes',
+ 'Mortadelo de cartró d\'1,40 m davant la paret de maó'
+];
+const n=i=>String(i+1).padStart(2,'0');
+const grid=document.getElementById('grid'),slides=document.getElementById('slides'),lb=document.getElementById('lb'),cnt=document.getElementById('cnt');
+grid.innerHTML=fotos.map((t,i)=>`<button type="button" data-i="${i}" aria-label="Obre la foto ${i+1}: ${t}"><img src="img/sala/t/sala-${n(i)}.jpg" alt="${t}" loading="${i<6?'eager':'lazy'}"></button>`).join('');
+slides.innerHTML=fotos.map((t,i)=>`<figure><img src="img/sala/sala-${n(i)}.jpg" alt="${t}" loading="lazy"></figure>`).join('');
+let cur=0;
+const go=(i,smooth=true)=>{cur=(i+fotos.length)%fotos.length;slides.children[cur].scrollIntoView({behavior:smooth?'smooth':'auto',inline:'center',block:'nearest'});cnt.textContent=`${cur+1} / ${fotos.length}`};
+const open=i=>{lb.classList.add('on');document.body.style.overflow='hidden';requestAnimationFrame(()=>go(i,false));history.replaceState(null,'','#'+(i+1));document.getElementById('tanca').focus()};
+const close=()=>{lb.classList.remove('on');document.body.style.overflow='';history.replaceState(null,'',location.pathname);grid.children[cur].focus()};
+grid.addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(+b.dataset.i)});
+document.getElementById('tanca').addEventListener('click',close);
+document.getElementById('ant').addEventListener('click',()=>go(cur-1));
+document.getElementById('seg').addEventListener('click',()=>go(cur+1));
+slides.addEventListener('scroll',()=>{const i=Math.round(slides.scrollLeft/slides.clientWidth);if(i!==cur&&i>=0&&i<fotos.length){cur=i;cnt.textContent=`${cur+1} / ${fotos.length}`;history.replaceState(null,'','#'+(cur+1))}},{passive:true});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+const h=parseInt(location.hash.slice(1),10);if(h>=1&&h<=fotos.length)open(h-1);
+}
+</script>
+</body>
+</html>
