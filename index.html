@@ -196,7 +196,7 @@ footer p{margin:0;font-size:15px;max-width:40em}
 .cnt{margin-top:8px!important;font-weight:800}.cnt b{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;font-size:24px;color:var(--r);display:inline}
 </style>
 <footer class="band"><div class="wrap">
-<div><b>Museu Mortadelo</b><p>Cassà de la Selva (Gironès) · info@museumortadelo.com</p><p id="visites" class="cnt" hidden></p></div>
+<div><b>Museu Mortadelo</b><p>Cassà de la Selva (Gironès) · info@museumortadelo.com</p><p id="comptador" class="cnt" hidden></p></div>
 <p>Mortadelo y Filemón © Herederos de Francisco Ibáñez / Penguin Random House Grupo Editorial. Web d'una col·lecció particular, sense ànim de lucre. Fotos de peces de la col·lecció.</p>
 </div></footer>
 
@@ -220,7 +220,7 @@ cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(tx
 <script data-goatcounter="https://museumortadelo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 {
-const el=document.getElementById('visites');
+const el=document.getElementById('comptador');
 fetch('https://museumortadelo.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():null).then(d=>{
   if(!d||d.count==null)return;
   const n=parseInt(String(d.count).replace(/\D/g,''),10);
