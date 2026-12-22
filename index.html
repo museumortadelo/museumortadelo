@@ -193,9 +193,10 @@ footer{background:var(--y);color:var(--k);border-top:3px solid var(--k)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:end}
 footer b{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;font-size:30px;display:block}
 footer p{margin:0;font-size:15px;max-width:40em}
+.cnt{margin-top:8px!important;font-weight:800}.cnt b{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;font-size:24px;color:var(--r);display:inline}
 </style>
 <footer class="band"><div class="wrap">
-<div><b>Museu Mortadelo</b><p>Cassà de la Selva (Gironès) · info@museumortadelo.com</p></div>
+<div><b>Museu Mortadelo</b><p>Cassà de la Selva (Gironès) · info@museumortadelo.com</p><p id="visites" class="cnt" hidden></p></div>
 <p>Mortadelo y Filemón © Herederos de Francisco Ibáñez / Penguin Random House Grupo Editorial. Web d'una col·lecció particular, sense ànim de lucre. Fotos de peces de la col·lecció.</p>
 </div></footer>
 
@@ -216,5 +217,21 @@ cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(tx
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script data-goatcounter="https://museumortadelo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+{
+const el=document.getElementById('visites');
+fetch('https://museumortadelo.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():null).then(d=>{
+  if(!d||d.count==null)return;
+  const n=parseInt(String(d.count).replace(/\D/g,''),10);
+  if(!n)return;
+  el.innerHTML='';
+  el.append('Ja ens han visitat ');
+  const b=document.createElement('b');b.textContent=n.toLocaleString('ca-ES');el.append(b);
+  el.append(n===1?' vegada':' vegades');
+  el.hidden=false;
+}).catch(()=>{});
+}
+</script>
 </body>
 </html>
