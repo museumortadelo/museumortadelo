@@ -93,9 +93,9 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
 </div>
 </div>
 <div class="wrap nums">
-<div><strong>1.029</strong><span>peces de marxandatge</span></div>
-<div><strong>450</strong><span>fitxes de publicacions</span></div>
-<div><strong>22</strong><span>llengües diferents</span></div>
+<div><strong data-k="marxandatge">1.034</strong><span>peces de marxandatge</span></div>
+<div><strong data-k="publicacions">462</strong><span>fitxes de publicacions</span></div>
+<div><strong data-k="llengues">22</strong><span>llengües diferents</span></div>
 <div><strong>1960</strong><span>el primer marxandatge</span></div>
 </div></section>
 
@@ -230,6 +230,14 @@ fetch('https://museumortadelo.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?
   const b=document.createElement('b');b.textContent=n.toLocaleString('ca-ES');el.append(b);
   el.append(n===1?' vegada':' vegades');
   el.hidden=false;
+}).catch(()=>{});
+}
+</script>
+<script>
+{
+fetch('dades.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
+  if(!d)return;
+  for(const el of document.querySelectorAll('[data-k]')){const v=d[el.dataset.k];if(Number.isFinite(v))el.textContent=v.toLocaleString('ca-ES')}
 }).catch(()=>{});
 }
 </script>
