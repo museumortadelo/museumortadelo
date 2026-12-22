@@ -174,7 +174,7 @@ textarea{min-height:110px;resize:vertical}
 <li><b>3</b><span>Quan la visita estigui confirmada, et donarem l'adreça i el dia et farem de guia.</span></li>
 </ol>
 <p>Escriu a:</p>
-<p class="mail">visites@museumortadelo.com</p>
+<p class="mail">info@museumortadelo.com</p>
 </div>
 <form id="f" novalidate>
 <label>Nom<input id="nom" name="nom" autocomplete="name" required></label>
@@ -183,7 +183,7 @@ textarea{min-height:110px;resize:vertical}
 <label>Nombre de persones<input id="persones" name="persones" type="number" min="1" inputmode="numeric"></label>
 <label class="full">Missatge<textarea id="missatge" name="missatge" placeholder="Som una família de quatre i ens agradaria venir un dissabte al matí…"></textarea></label>
 <button class="btn full" type="submit" style="justify-self:start">Prepara el correu</button>
-<div id="out" role="status"><strong>El teu correu per a visites@museumortadelo.com:</strong><pre id="txt"></pre><a class="btn" id="mailto" href="#" style="background:var(--k)">Obre el correu</a> <button class="btn" type="button" id="copy" style="background:#fff;color:var(--k)">Copia el text</button></div>
+<div id="out" role="status"><strong>El teu correu per a info@museumortadelo.com:</strong><pre id="txt"></pre><a class="btn" id="mailto" href="#" style="background:var(--k)">Obre el correu</a> <button class="btn" type="button" id="copy" style="background:#fff;color:var(--k)">Copia el text</button></div>
 <p class="note">Prototip: el botó prepara el missatge perquè l'enviïs des del teu correu. No s'envia res des de la web.</p>
 </form>
 </div></section>
@@ -195,7 +195,7 @@ footer b{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;font-size:
 footer p{margin:0;font-size:15px;max-width:40em}
 </style>
 <footer class="band"><div class="wrap">
-<div><b>Museu Mortadelo</b><p>Cassà de la Selva (Gironès) · visites@museumortadelo.com</p></div>
+<div><b>Museu Mortadelo</b><p>Cassà de la Selva (Gironès) · info@museumortadelo.com</p></div>
 <p>Mortadelo y Filemón © Herederos de Francisco Ibáñez / Penguin Random House Grupo Editorial. Web d'una col·lecció particular, sense ànim de lucre. Fotos de peces de la col·lecció.</p>
 </div></footer>
 
@@ -209,7 +209,7 @@ f.addEventListener('submit',e=>{
   if(d){const [y,m,dd]=d.split('-').map(Number);dt=new Date(y,m-1,dd).toLocaleDateString('ca-ES',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
   const body=`Hola,\n\nM'agradaria visitar el Museu Mortadelo.\n\nNom: ${v('nom')||'—'}\nCorreu: ${v('correu')||'—'}\nDia que m'aniria bé: ${dt||'flexible'}\nNombre de persones: ${v('persones')||'—'}\n\n${v('missatge')}\n\nGràcies!`;
   txt.textContent=body;
-  mt.href='mailto:visites@museumortadelo.com?subject='+encodeURIComponent('Visita al Museu Mortadelo')+'&body='+encodeURIComponent(body);
+  mt.href='mailto:info@museumortadelo.com?subject='+encodeURIComponent('Visita al Museu Mortadelo')+'&body='+encodeURIComponent(body);
   out.style.display='block';
 });
 cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt.textContent);cp.textContent='Copiat!'}catch(e){cp.textContent='No s\'ha pogut copiar'}});
