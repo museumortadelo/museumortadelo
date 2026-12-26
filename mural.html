@@ -13,7 +13,7 @@
 <style>
 :root{color-scheme:light;--y:#FEDD00;--r:#EE2737;--g:#00AD6F;--b:#00A3E0;--k:#141414;--w:#ffffff}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:118px}
+html{scroll-behavior:smooth;scroll-padding-top:150px}@media(min-width:900px){html{scroll-padding-top:84px}}
 body{margin:0;background:var(--w);color:var(--k);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0 0 .35em;letter-spacing:.01em}
 h2{font-size:clamp(36px,6vw,58px)}h3{font-size:22px}
@@ -32,19 +32,17 @@ p{margin:0 0 1em}
 /* Pestanyes fixes, cadascuna del seu color */
 .proto{background:var(--k);color:#fff;font-size:13px;text-align:center;padding:5px 16px}
 nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:4px solid var(--k)}
-nav .wrap{padding:8px max(5vw,16px) 10px}
-nav .brand{font-family:"Luckiest Guy",Impact,sans-serif;font-size:22px;text-decoration:none;display:block;margin-bottom:6px}
-.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px}
-.tabs::-webkit-scrollbar{display:none}
-.tabs a{flex:none;text-decoration:none;font-weight:800;font-size:15px;padding:7px 14px;border:3px solid var(--k);border-radius:10px;box-shadow:3px 3px 0 var(--k);white-space:nowrap;transition:transform .15s}
+nav .wrap{padding:8px max(4vw,10px) 10px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding:2px 4px 4px 2px}
+.tabs a{text-decoration:none;font-weight:800;font-size:15px;padding:7px 14px;border:3px solid var(--k);border-radius:10px;box-shadow:3px 3px 0 var(--k);transition:transform .15s}
 .tabs a.on{transform:translateY(-2px);box-shadow:3px 5px 0 var(--k);outline:3px solid var(--k);outline-offset:2px}
+@media(max-width:899px){.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.tabs a{display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.15;padding:5px 4px;min-height:44px;border-width:2px;box-shadow:2px 2px 0 var(--k)}.tabs a.on{outline-width:2px}}
 .t-museu{background:var(--g);color:var(--k)}
 .t-boomer{background:var(--k);color:var(--y)}
 .t-col{background:var(--y);color:var(--k)}
 .t-mural{background:var(--r);color:#fff}
 .t-sabies{background:var(--b);color:var(--k)}
 .t-visites{background:#fff;color:var(--k)}
-@media(min-width:900px){nav .wrap{display:flex;align-items:center;gap:24px}nav .brand{margin:0 auto 0 0}}
 
 /* Tira de fotos horitzontal */
 .tira{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;margin:8px -4px 22px;scrollbar-width:thin}
@@ -125,11 +123,10 @@ footer p{margin:0;font-size:14px;max-width:40em}
 <body>
 <div class="proto">Maqueta per revisar · desembre 2026</div>
 <nav><div class="wrap">
-<a class="brand" href="maqueta.html#museu">Museu Mortadelo</a>
 <div class="tabs" id="tabs">
 <a class="t-museu" href="maqueta.html#museu">Museu Mortadelo</a>
 <a class="t-boomer" href="maqueta.html#boomer">Història d'un boomer</a>
-<a class="t-col" href="maqueta.html#col">Col·lecció de col·leccions</a>
+<a class="t-col" href="maqueta.html#col">Una col·lecció de col·leccions</a>
 <a class="t-mural on" aria-current="page" href="maqueta.html#mural">El mural</a>
 <a class="t-sabies" href="maqueta.html#sabies">Sabies que…?</a>
 <a class="t-visites" href="maqueta.html#visites">Visites</a>
