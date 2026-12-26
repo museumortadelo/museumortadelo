@@ -36,10 +36,10 @@ nav .wrap{padding:8px max(4vw,10px) 10px}
 .tabs a.on{transform:translateY(-2px);box-shadow:3px 5px 0 var(--k);outline:3px solid var(--k);outline-offset:2px}
 @media(max-width:899px){.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.tabs a{display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.15;padding:5px 4px;min-height:44px;border-width:2px;box-shadow:2px 2px 0 var(--k)}.tabs a.on{outline-width:2px}}
 .t-museu{background:var(--g);color:var(--k)}
-.t-boomer{background:var(--k);color:var(--y)}
-.t-col{background:var(--y);color:var(--k)}
-.t-mural{background:var(--r);color:#fff}
-.t-sabies{background:var(--b);color:var(--k)}
+.t-boomer{background:var(--r);color:#fff}
+.t-col{background:var(--b);color:var(--k)}
+.t-mural{background:var(--y);color:var(--k)}
+.t-sabies{background:var(--k);color:var(--y)}
 .t-visites{background:#fff;color:var(--k)}
 
 /* Tira de fotos horitzontal */
@@ -49,7 +49,14 @@ nav .wrap{padding:8px max(4vw,10px) 10px}
 .tira .cap{padding:10px 14px 14px;font-size:15px;line-height:1.45}
 .tira .cap b{display:block;font-size:16px}
 .tira .yr{display:inline-block;background:var(--y);border:2px solid var(--k);font-weight:800;font-size:13px;padding:0 8px;border-radius:6px;margin-bottom:4px}
-.hint{font-size:14px;font-weight:700;opacity:.8;margin:0}
+.tira{scrollbar-width:none;margin-bottom:0;scroll-padding-inline:4px}.tira::-webkit-scrollbar{display:none}
+.guia{--fg:var(--k);display:flex;align-items:center;gap:10px;margin:4px 0 26px}
+#boomer .guia,#sabies .guia{--fg:#fff}
+.guia button{all:unset;cursor:pointer;flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:3px solid var(--fg);color:var(--fg);font-size:24px;font-weight:800;line-height:1;transition:opacity .2s}
+.guia button:disabled{opacity:.3;cursor:default}
+.guia button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.guia .pista{flex:1;height:10px;border:2px solid var(--fg);border-radius:99px;position:relative;overflow:hidden}
+.guia .dit{position:absolute;top:0;bottom:0;left:0;background:var(--fg);border-radius:99px;min-width:18px}
 .more{margin-top:4px}
 
 /* 1 · Museu (verd) */
@@ -71,30 +78,30 @@ nav .wrap{padding:8px max(4vw,10px) 10px}
 @media(max-width:760px){.hero,.text2{grid-template-columns:1fr}.hero figure{max-width:440px}}
 
 /* 2 · Boomer (negre) */
-#boomer{background:var(--k);color:#fff}
-#boomer h2{color:var(--y)}
-#boomer .tira > *{border-color:var(--y);box-shadow:5px 5px 0 var(--y)}
-#boomer .btn{background:var(--y);color:var(--k);border-color:var(--y);box-shadow:4px 4px 0 #fff}
+#boomer{background:var(--r);color:#fff;--fg:#fff}
+#boomer .btn{background:#fff;color:var(--k)}
 
 /* 3 · Col·leccions (groc) */
-#col{background:var(--y);color:var(--k)}
+#col{background:var(--b);color:var(--k)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
 .chips li{background:#fff;border:2px solid var(--k);border-radius:999px;padding:3px 12px;font-weight:700;font-size:15px}
-#col .btn{background:var(--k);color:var(--y)}
+#col .btn{background:var(--k);color:#fff}
 
 /* 4 · Mural (vermell) */
-#mural{background:var(--r);color:#fff}
-#mural .btn{background:#fff;color:var(--k)}
+#mural{background:var(--y);color:var(--k)}
+#mural .btn{background:var(--k);color:var(--y)}
 #mural dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0 0 22px;font-size:16px;max-width:40em}
 #mural dt{font-weight:800}#mural dd{margin:0}
 
 /* 5 · Sabies que (blau) */
-#sabies{background:var(--b);color:var(--k)}
+#sabies{background:var(--k);color:#fff;--fg:#fff}
+#sabies h2{color:var(--y)}
+#sabies .tira > *{border-color:var(--y);box-shadow:5px 5px 0 var(--y)}
 .fet{padding:18px 18px 20px!important;justify-content:flex-start}
-.fet .q{font-family:"Luckiest Guy",Impact,sans-serif;font-size:44px;line-height:1;color:var(--b);-webkit-text-stroke:1.5px var(--k)}
+.fet .q{font-family:"Luckiest Guy",Impact,sans-serif;font-size:44px;line-height:1;color:var(--y);-webkit-text-stroke:1.5px var(--k)}
 .fet p{margin:6px 0 0;font-size:16px;line-height:1.5}
 .fet img{border-radius:10px;border:2px solid var(--k);margin-top:12px;aspect-ratio:16/9}
-#sabies .btn{background:var(--k);color:#fff}
+#sabies .btn{background:var(--y);color:var(--k);border-color:var(--y);box-shadow:4px 4px 0 #fff}
 
 /* 6 · Visites (blanc) */
 #visites .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
@@ -149,7 +156,6 @@ footer p{margin:0;font-size:14px;max-width:40em}
 </div>
 
 <h2 class="shout">La sala</h2>
-<p class="hint">Llisca per veure més fotos →</p>
 <div class="tira">
 <a href="galeria.html#1"><img src="img/sala/t/sala-01.jpg" alt="Vista general de la sala del museu amb vitrines a banda i banda"><span class="cap">La sala, de cap a cap</span></a>
 <a href="galeria.html#2"><img src="img/sala/t/sala-02.jpg" alt="Perspectiva de la sala amb figures de cartró a sobre de les vitrines" loading="lazy"><span class="cap">L'Ofèlia i el Súper vigilen les vitrines</span></a>
@@ -179,9 +185,8 @@ footer p{margin:0;font-size:14px;max-width:40em}
 
 <!-- 2 · HISTÒRIA D'UN BOOMER · negre -->
 <section id="boomer" class="band"><div class="wrap">
-<h2>Mortadelo, història d'un boomer</h2>
+<h2 class="shout">Mortadelo, història d'un boomer</h2>
 <p class="intro">Mortadelo va néixer el 1958: és un boomer de cap a peus. Al seu voltant hi ha anat apareixent de tot, i cada objecte explica com era la vida quan es va fer: com jugàvem, com llegíem, què miràvem a la tele i què ens posàvem a la motxilla. El museu és, també, la vida d'una generació.</p>
-<p class="hint">Llisca per anar endavant en el temps →</p>
 <div class="tira">
 <div><img src="img/calcomanies-pamies.jpg" alt="Full de calcomanies amb personatges de Bruguera" loading="lazy"><span class="cap"><span class="yr">1960</span><b>Les calcomanies</b>El primer marxandatge que es coneix: un full de calcomanies de regal.</span></div>
 <div><img src="img/calendari-1967.jpg" alt="Calendari de Bruguera de 1967 amb Mortadelo i Filemón" loading="lazy"><span class="cap"><span class="yr">1967</span><b>El calendari de casa</b>Quan el calendari de la cuina també era un còmic.</span></div>
@@ -195,10 +200,9 @@ footer p{margin:0;font-size:14px;max-width:40em}
 
 <!-- 3 · UNA COL·LECCIÓ DE COL·LECCIONS · groc -->
 <section id="col" class="band"><div class="wrap">
-<h2>Una col·lecció de col·leccions</h2>
+<h2 class="shout">Una col·lecció de col·leccions</h2>
 <p class="intro">El museu no és una sola col·lecció: en són moltes. Cada vitrina en guarda una, i cadascuna té la seva història.</p>
 <ul class="chips"><li>Pins</li><li>Clauers</li><li>Tasses</li><li>Tazos</li><li>Bitllets</li><li>Segells</li><li>Peluixos</li><li>Pòsters</li><li>Pegats</li><li>Enganxines</li><li>Cromos</li><li>Figures</li><li>Monedes</li><li>…i moltes més</li></ul>
-<p class="hint">Llisca per veure-les →</p>
 <div class="tira">
 <div><img src="img/sala/t/sala-07.jpg" alt="Vitrines amb clauers, pins, tazos i bitllets" loading="lazy"><span class="cap"><b>Clauers, pins i tazos</b>Petites peces que es col·leccionaven a grapats.</span></div>
 <div><img src="img/sala/t/sala-08.jpg" alt="Vitrines plenes de figures i joguines" loading="lazy"><span class="cap"><b>Figures i joguines</b>De tots els materials, mides i èpoques.</span></div>
@@ -212,14 +216,13 @@ footer p{margin:0;font-size:14px;max-width:40em}
 
 <!-- 4 · EL MURAL · vermell -->
 <section id="mural" class="band"><div class="wrap">
-<h2 class="shout">El mural de Mortadelo</h2>
+<h2>El mural de Mortadelo</h2>
 <p class="intro">Des del setembre de 2026, Cassà de la Selva té un mural de gran format de Mortadelo i Filemón, obra del grafiter Werens. Els personatges d'Ibáñez fan sonar la festa major en un carrer del poble.</p>
 <dl>
 <dt>Autor</dt><dd>Werens</dd>
 <dt>Inauguració</dt><dd>19 de setembre de 2026, amb Núria Ibáñez</dd>
 <dt>Ruta</dt><dd>Forma part de la ruta d'art urbà de Cassà</dd>
 </dl>
-<p class="hint">Llisca per veure'n els detalls →</p>
 <div class="tira">
 <div><img src="img/mural/t/mural-01.jpg" alt="El mural de Mortadelo i Filemón sencer, amb la Mortadelo's Band tocant en un carrer de Cassà" loading="lazy"><span class="cap"><b>El mural sencer</b>Tota la colla, de festa major.</span></div>
 <div><img src="img/mural/t/mural-02.jpg" alt="Detall del mural: l'Ofèlia canta, Mortadelo toca el violí i Filemón la tuba" loading="lazy"><span class="cap"><b>La Mortadelo's Band</b>L'Ofèlia canta i els agents toquen.</span></div>
@@ -233,9 +236,8 @@ footer p{margin:0;font-size:14px;max-width:40em}
 
 <!-- 5 · SABIES QUE…? · blau -->
 <section id="sabies" class="band"><div class="wrap">
-<h2 class="shout">Sabies que…?</h2>
+<h2>Sabies que…?</h2>
 <p class="intro">Curiositats de Mortadelo, de Filemón i del seu creador, explicades per a tothom.</p>
-<p class="hint">Llisca per descobrir-ne més →</p>
 <div class="tira">
 <div class="fet"><span class="q">?</span><p>Mortadelo va aparèixer per primer cop el <b>20 de gener de 1958</b>, al número 1394 de la revista <i>Pulgarcito</i>.</p></div>
 <div class="fet"><span class="q">?</span><p>Al principi no eren espies: tenien una <b>agència d'informació</b>. La T.I.A. no va arribar fins al 1969, amb <i>El sulfato atómico</i>.</p></div>
@@ -285,6 +287,18 @@ const set=id=>tabs.forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.classL
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)set(e.target.id)}),{rootMargin:'-45% 0px -50% 0px'});
 document.querySelectorAll('section[id]').forEach(s=>io.observe(s));
 set('museu');
+// Guia de lliscament sempre visible sota cada tira
+document.querySelectorAll('.tira').forEach(t=>{
+ const g=document.createElement('div');g.className='guia';
+ g.innerHTML='<button type="button" aria-label="Anterior">‹</button><div class="pista" aria-hidden="true"><div class="dit"></div></div><button type="button" aria-label="Següent">›</button>';
+ t.after(g);const [a,,b]=g.children,dit=g.querySelector('.dit'),pista=g.querySelector('.pista');
+ const step=()=>{const c=t.children[0];return c?c.getBoundingClientRect().width+16:t.clientWidth*.8};
+ a.onclick=()=>t.scrollBy({left:-step(),behavior:'smooth'});b.onclick=()=>t.scrollBy({left:step(),behavior:'smooth'});
+ const upd=()=>{const max=t.scrollWidth-t.clientWidth,r=t.clientWidth/t.scrollWidth,W=pista.clientWidth,w=Math.max(18,W*r);
+  dit.style.width=w+'px';dit.style.transform=`translateX(${max>0?(W-w)*t.scrollLeft/max:0}px)`;
+  a.disabled=t.scrollLeft<=2;b.disabled=t.scrollLeft>=max-2;g.style.display=max>2?'':'none'};
+ t.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();setTimeout(upd,600);
+});
 // Xifres des de dades.json
 fetch('dades.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>document.querySelectorAll('[data-k]').forEach(el=>{const v=d[el.dataset.k];if(typeof v==='number')el.textContent=v.toLocaleString('ca-ES')})).catch(()=>{});
 // Formulari de visites

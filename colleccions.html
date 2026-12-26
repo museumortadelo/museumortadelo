@@ -37,10 +37,10 @@ nav .wrap{padding:8px max(4vw,10px) 10px}
 .tabs a.on{transform:translateY(-2px);box-shadow:3px 5px 0 var(--k);outline:3px solid var(--k);outline-offset:2px}
 @media(max-width:899px){.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.tabs a{display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.15;padding:5px 4px;min-height:44px;border-width:2px;box-shadow:2px 2px 0 var(--k)}.tabs a.on{outline-width:2px}}
 .t-museu{background:var(--g);color:var(--k)}
-.t-boomer{background:var(--k);color:var(--y)}
-.t-col{background:var(--y);color:var(--k)}
-.t-mural{background:var(--r);color:#fff}
-.t-sabies{background:var(--b);color:var(--k)}
+.t-boomer{background:var(--r);color:#fff}
+.t-col{background:var(--b);color:var(--k)}
+.t-mural{background:var(--y);color:var(--k)}
+.t-sabies{background:var(--k);color:var(--y)}
 .t-visites{background:#fff;color:var(--k)}
 
 /* Tira de fotos horitzontal */
@@ -50,7 +50,14 @@ nav .wrap{padding:8px max(4vw,10px) 10px}
 .tira .cap{padding:10px 14px 14px;font-size:15px;line-height:1.45}
 .tira .cap b{display:block;font-size:16px}
 .tira .yr{display:inline-block;background:var(--y);border:2px solid var(--k);font-weight:800;font-size:13px;padding:0 8px;border-radius:6px;margin-bottom:4px}
-.hint{font-size:14px;font-weight:700;opacity:.8;margin:0}
+.tira{scrollbar-width:none;margin-bottom:0;scroll-padding-inline:4px}.tira::-webkit-scrollbar{display:none}
+.guia{--fg:var(--k);display:flex;align-items:center;gap:10px;margin:4px 0 26px}
+#boomer .guia,#sabies .guia{--fg:#fff}
+.guia button{all:unset;cursor:pointer;flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:3px solid var(--fg);color:var(--fg);font-size:24px;font-weight:800;line-height:1;transition:opacity .2s}
+.guia button:disabled{opacity:.3;cursor:default}
+.guia button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.guia .pista{flex:1;height:10px;border:2px solid var(--fg);border-radius:99px;position:relative;overflow:hidden}
+.guia .dit{position:absolute;top:0;bottom:0;left:0;background:var(--fg);border-radius:99px;min-width:18px}
 .more{margin-top:4px}
 
 /* 1 · Museu (verd) */
@@ -72,30 +79,30 @@ nav .wrap{padding:8px max(4vw,10px) 10px}
 @media(max-width:760px){.hero,.text2{grid-template-columns:1fr}.hero figure{max-width:440px}}
 
 /* 2 · Boomer (negre) */
-#boomer{background:var(--k);color:#fff}
-#boomer h2{color:var(--y)}
-#boomer .tira > *{border-color:var(--y);box-shadow:5px 5px 0 var(--y)}
-#boomer .btn{background:var(--y);color:var(--k);border-color:var(--y);box-shadow:4px 4px 0 #fff}
+#boomer{background:var(--r);color:#fff;--fg:#fff}
+#boomer .btn{background:#fff;color:var(--k)}
 
 /* 3 · Col·leccions (groc) */
-#col{background:var(--y);color:var(--k)}
+#col{background:var(--b);color:var(--k)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
 .chips li{background:#fff;border:2px solid var(--k);border-radius:999px;padding:3px 12px;font-weight:700;font-size:15px}
-#col .btn{background:var(--k);color:var(--y)}
+#col .btn{background:var(--k);color:#fff}
 
 /* 4 · Mural (vermell) */
-#mural{background:var(--r);color:#fff}
-#mural .btn{background:#fff;color:var(--k)}
+#mural{background:var(--y);color:var(--k)}
+#mural .btn{background:var(--k);color:var(--y)}
 #mural dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0 0 22px;font-size:16px;max-width:40em}
 #mural dt{font-weight:800}#mural dd{margin:0}
 
 /* 5 · Sabies que (blau) */
-#sabies{background:var(--b);color:var(--k)}
+#sabies{background:var(--k);color:#fff;--fg:#fff}
+#sabies h2{color:var(--y)}
+#sabies .tira > *{border-color:var(--y);box-shadow:5px 5px 0 var(--y)}
 .fet{padding:18px 18px 20px!important;justify-content:flex-start}
-.fet .q{font-family:"Luckiest Guy",Impact,sans-serif;font-size:44px;line-height:1;color:var(--b);-webkit-text-stroke:1.5px var(--k)}
+.fet .q{font-family:"Luckiest Guy",Impact,sans-serif;font-size:44px;line-height:1;color:var(--y);-webkit-text-stroke:1.5px var(--k)}
 .fet p{margin:6px 0 0;font-size:16px;line-height:1.5}
 .fet img{border-radius:10px;border:2px solid var(--k);margin-top:12px;aspect-ratio:16/9}
-#sabies .btn{background:var(--k);color:#fff}
+#sabies .btn{background:var(--y);color:var(--k);border-color:var(--y);box-shadow:4px 4px 0 #fff}
 
 /* 6 · Visites (blanc) */
 #visites .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
@@ -117,6 +124,7 @@ footer{background:var(--k);color:#fff;padding:32px max(5vw,16px)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:end}
 footer b{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;font-size:28px;display:block;color:var(--y)}
 footer p{margin:0;font-size:14px;max-width:40em}
+.cnt{margin-top:8px!important;font-weight:800}.cnt b{font-family:"Luckiest Guy",Impact,sans-serif;font-weight:400;font-size:22px;color:var(--y);display:inline}
 </style>
 </head>
 <body>
@@ -131,7 +139,7 @@ footer p{margin:0;font-size:14px;max-width:40em}
 <a class="t-visites" href="index.html#visites">Visites</a>
 </div>
 </div></nav>
-<section class="band" style="background:var(--y);color:var(--k);min-height:60vh"><div class="wrap">
+<section class="band" style="background:var(--b);color:var(--k);min-height:60vh"><div class="wrap">
 <a href="index.html#col" style="font-weight:800">← Tornar a l'inici</a>
 <h1 style="font-size:clamp(44px,8vw,90px);margin-top:16px">Una col·lecció de col·leccions</h1>
 <p class="intro">Aquesta pàgina tindrà l'apartat sencer: la descripció desenvolupada i totes les fotos.</p>
