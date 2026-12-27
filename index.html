@@ -46,6 +46,8 @@ nav .wrap{padding:8px max(4vw,10px) 10px}
 .tira{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;margin:8px -4px 22px;scrollbar-width:thin}
 .tira > *{flex:0 0 min(78%,340px);scroll-snap-align:start;text-decoration:none;background:#fff;color:var(--k);border:3px solid var(--k);border-radius:16px;overflow:hidden;box-shadow:5px 5px 0 var(--k);display:flex;flex-direction:column}
 .tira img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#ddd}
+.tira.retrats > *{flex-basis:min(62%,260px)}.tira.retrats img{aspect-ratio:3/4}
+img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;pointer-events:none}
 .tira .cap{padding:10px 14px 14px;font-size:15px;line-height:1.45}
 .tira .cap b{display:block;font-size:16px}
 .tira .yr{display:inline-block;background:var(--y);border:2px solid var(--k);font-weight:800;font-size:13px;padding:0 8px;border-radius:6px;margin-bottom:4px}
@@ -159,17 +161,17 @@ footer p{margin:0;font-size:14px;max-width:40em}
 <div>
 <span class="tag">Cassà de la Selva · Gironès</span>
 <h1 class="shout">Museu Mortadelo</h1>
-<p class="lead">Més de 1.400 peces dedicades a Mortadelo i Filemón i a tot l'univers de Francisco Ibáñez, des de les calcomanies de 1960 fins a les monedes de 2026.</p>
-<a class="btn" href="#visites">Demana una visita</a><span class="free">Entrada gratuïta</span>
+<p class="lead">Hola! Soc en Mortadelo. Des que el meu pare, Francisco Ibáñez, ens va deixar, he plegat de la Pensió El Calvario i m'he instal·lat aquí. Passa, que t'ensenyo casa meva!</p>
+<a class="btn" href="#visites">Vine a veure'm</a><span class="free">Entrada gratuïta</span>
 </div>
 <figure>
 <img src="img/sala/portada.jpg" alt="Figura de cartró de Mortadelo d'1,40 metres a la sala del museu, davant una paret de maó amb revistes de Clever &amp; Smart">
-<figcaption>Mortadelo d'1,40 m et rep a la sala del museu</figcaption>
+<figcaption>Aquest soc jo, d'1,40 m, rebent les visites</figcaption>
 </figure>
 </div>
 <details class="mes"><summary><span class="o">Llegir més</span><span class="c">Amagar</span></summary><div class="fons">
-<p>El museu és una col·lecció particular, reunida durant anys i exposada a Cassà de la Selva. Hi ha de tot: àlbums i revistes de Bruguera, publicacions de mig món, joguines, material escolar, calendaris, cartells de cinema, regals promocionals…</p>
-<p>Cada peça està catalogada amb la seva fitxa: què és, qui la va fer i de quin any és. La visita és una manera de passejar per més de seixanta anys d'història del còmic i de la cultura popular de la mà dels agents més desastrosos de la T.I.A.</p>
+<p>A la pensió no hi cabia res més: el Filemón es queixava que dormia entre caixes. Així que m'he endut tots els meus records a un lloc on hi caben de sobres. Àlbums, revistes de mig món, joguines, calendaris, cartells, regals de tota mena… Seixanta anys de vida dona per a moltes coses!</p>
+<p>Cada peça té la seva fitxa, amb què és, qui la va fer i de quin any és. A la T.I.A. som molt d'arxivar, encara que després no trobem mai res. Aquí, en canvi, ho tinc tot a lloc.</p>
 </div></details>
 <div class="nums">
 <div><strong data-k="marxandatge">1.038</strong><span>peces de marxandatge</span></div>
@@ -178,117 +180,127 @@ footer p{margin:0;font-size:14px;max-width:40em}
 <div><strong><em>en</em> <b>25</b></strong><span>idiomes</span></div>
 </div>
 
-<h2 class="shout bloc">La sala</h2>
-<p class="lead">Parets de pedra i de maó, vitrines plenes de figures i els cartells de totes les pel·lícules: un museu ple de TIA.</p>
+<h2 class="shout bloc">Casa meva</h2>
+<p class="lead">Parets de pedra i de maó, vitrines plenes fins dalt i els cartells de totes les meves pel·lícules. És petita, però és meva.</p>
 <details class="mes"><summary><span class="o">Llegir més</span><span class="c">Amagar</span></summary><div class="fons">
-<p>La sala està pensada per a la col·lecció. Les vitrines s'ordenen per col·leccions, les figures grans vigilen des de dalt dels mobles i la paret de pedra està dedicada al cinema.</p>
-<p>Algunes prestatgeries i caixes estan fetes a mà i folrades amb vinyetes de còmic, per guardar-hi les col·leccions de revistes. Toca qualsevol foto per veure-la a pantalla completa.</p>
+<p>Ho he endreçat tot per col·leccions, que si no, no trobo res. Les figures grans fan guàrdia a dalt dels mobles, i la paret de pedra l'he dedicada al cinema.</p>
+<p>Algunes prestatgeries i caixes les he folrat a mà amb vinyetes de còmic. Les fotos són per fer-te venir ganes: per veure-ho tot de prop, hauràs de venir a casa.</p>
 </div></details>
 <div class="tira">
-<a href="galeria.html#1"><img src="img/sala/t/sala-01.jpg" alt="La sala, de cap a cap"><span class="cap">La sala, de cap a cap</span></a>
-<a href="galeria.html#2"><img src="img/sala/t/sala-02.jpg" alt="L'Ofèlia i el Súper vigilen les vitrines"><span class="cap">L'Ofèlia i el Súper vigilen les vitrines</span></a>
-<a href="galeria.html#3"><img src="img/sala/t/sala-03.jpg" alt="La sala des de l'entrada" loading="lazy"><span class="cap">La sala des de l'entrada</span></a>
-<a href="galeria.html#4"><img src="img/sala/t/sala-04.jpg" alt="La paret del cinema" loading="lazy"><span class="cap">La paret del cinema</span></a>
-<a href="galeria.html#5"><img src="img/sala/t/sala-05.jpg" alt="Cartells, jocs i trencaclosques" loading="lazy"><span class="cap">Cartells, jocs i trencaclosques</span></a>
-<a href="galeria.html#6"><img src="img/sala/t/sala-06.jpg" alt="El racó de Bruguera" loading="lazy"><span class="cap">El racó de Bruguera</span></a>
-<a href="galeria.html#7"><img src="img/sala/t/sala-07.jpg" alt="Clauers, pins, tazos, bitllets…" loading="lazy"><span class="cap">Clauers, pins, tazos, bitllets…</span></a>
-<a href="galeria.html#8"><img src="img/sala/t/sala-08.jpg" alt="Figures, joguines i material escolar" loading="lazy"><span class="cap">Figures, joguines i material escolar</span></a>
-<a href="galeria.html#9"><img src="img/sala/t/sala-09.jpg" alt="Vitrines de peces de tota mena" loading="lazy"><span class="cap">Vitrines de peces de tota mena</span></a>
-<a href="galeria.html#10"><img src="img/sala/t/sala-10.jpg" alt="Figures grans" loading="lazy"><span class="cap">Figures grans</span></a>
-<a href="galeria.html#11"><img src="img/sala/t/sala-11.jpg" alt="Col·leccions, vídeos i revistes" loading="lazy"><span class="cap">Col·leccions, vídeos i revistes</span></a>
-<a href="galeria.html#12"><img src="img/sala/t/sala-12.jpg" alt="Mortadelos i revistes de tot el món" loading="lazy"><span class="cap">Mortadelos i revistes de tot el món</span></a>
-<a href="galeria.html#13"><img src="img/sala/t/sala-13.jpg" alt="Prestatgeries folrades de vinyetes, fetes a mà" loading="lazy"><span class="cap">Prestatgeries folrades de vinyetes, fetes a mà</span></a>
-<a href="galeria.html#14"><img src="img/sala/t/sala-14.jpg" alt="Mortadelo d'1,40 m davant la paret de maó" loading="lazy"><span class="cap">Mortadelo d'1,40 m davant la paret de maó</span></a>
+<div><img src="img/sala/t/sala-01.jpg" alt="La sala, de cap a cap"><span class="cap">Benvinguts a casa meva!</span></div>
+<div><img src="img/sala/t/sala-02.jpg" alt="L'Ofèlia i el Súper vigilen les vitrines"><span class="cap">L'Ofèlia i el Súper em vigilen des de dalt. No hi ha manera de fer la migdiada.</span></div>
+<div><img src="img/sala/t/sala-03.jpg" alt="La sala des de l'entrada" loading="lazy"><span class="cap">Així ho veus quan entres.</span></div>
+<div><img src="img/sala/t/sala-04.jpg" alt="La paret del cinema" loading="lazy"><span class="cap">La paret del cinema: totes les meves pel·lícules.</span></div>
+<div><img src="img/sala/t/sala-05.jpg" alt="Cartells, jocs i trencaclosques" loading="lazy"><span class="cap">Cartells, jocs i trencaclosques.</span></div>
+<div><img src="img/sala/t/sala-06.jpg" alt="El racó de Bruguera" loading="lazy"><span class="cap">El racó de Bruguera, la meva primera casa.</span></div>
+<div><img src="img/sala/t/sala-07.jpg" alt="Clauers, pins, tazos, bitllets" loading="lazy"><span class="cap">Clauers, pins, tazos, bitllets…</span></div>
+<div><img src="img/sala/t/sala-08.jpg" alt="Figures, joguines i material escolar" loading="lazy"><span class="cap">Figures, joguines i material escolar.</span></div>
+<div><img src="img/sala/t/sala-09.jpg" alt="Vitrines de peces de tota mena" loading="lazy"><span class="cap">Vitrines de peces de tota mena.</span></div>
+<div><img src="img/sala/t/sala-10.jpg" alt="Figures grans" loading="lazy"><span class="cap">Les figures grans, de guàrdia.</span></div>
+<div><img src="img/sala/t/sala-11.jpg" alt="Col·leccions, vídeos i revistes" loading="lazy"><span class="cap">Col·leccions, vídeos i revistes.</span></div>
+<div><img src="img/sala/t/sala-12.jpg" alt="Mortadelos i revistes de tot el món" loading="lazy"><span class="cap">Jo, en totes les mides i en revistes de tot el món.</span></div>
+<div><img src="img/sala/t/sala-13.jpg" alt="Prestatgeries folrades de vinyetes" loading="lazy"><span class="cap">Prestatgeries folrades de vinyetes, fetes a mà.</span></div>
+<div><img src="img/sala/t/sala-14.jpg" alt="Mortadelo d'1,40 m davant la paret de maó" loading="lazy"><span class="cap">Jo, a mida gairebé real.</span></div>
+</div>
+
+<h2 class="shout bloc">Els meus companys</h2>
+<p class="lead">Sol no hauria arribat enlloc. Bé, sí: al calabós. Et presento la colla amb qui he compartit més de seixanta anys de missions.</p>
+<details class="mes"><summary><span class="o">Llegir més</span><span class="c">Amagar</span></summary><div class="fons">
+<p>Alguns viuen amb mi al museu, en forma de figura, de ninot o de cartró. Els altres, de tant en tant, passen a fer una visita. El Filemón diu que només ve a vigilar-me, però jo sé que m'enyora.</p>
+</div></details>
+<div class="tira retrats">
+<div><img src="img/colla/mortadelo.jpg" alt="Figura de Mortadelo, amb ulleres i levita negra"><span class="cap"><b>Mortadelo</b>Aquest soc jo. Agent de la T.I.A., mestre de la disfressa i especialista a fugir corrents.</span></div>
+<div><img src="img/colla/filemon.jpg" alt="Figura de Filemón, amb camisa blanca i pantalons vermells"><span class="cap"><b>Filemón Pi</b>El meu cap i company d'habitació a la pensió. Diu que mana ell… i també és ell qui rep més garrotades.</span></div>
+<div><img src="img/colla/super.jpg" alt="Figura de cartró del Superintendente Vicente, amb vestit blau" loading="lazy"><span class="cap"><b>El Súper</b>El cap de la T.I.A. Quan crida «Mortadeloooo!», se sent fins a Cassà.</span></div>
+<div><img src="img/colla/ofelia.jpg" alt="Figura de cartró de l'Ofèlia, amb vestit vermell" loading="lazy"><span class="cap"><b>L'Ofèlia</b>La secretària del Súper. Té un cor d'or i un mal geni de ferro: millor no fer-la enfadar.</span></div>
 </div>
 </div></section>
 
 <!-- 2 · HISTÒRIA D'UN BOOMER -->
 <section id="boomer" class="band"><div class="wrap">
-<h2 class="shout">Mortadelo, història d'un boomer</h2>
-<p class="lead">Mortadelo va néixer el 1958 i, com tots els boomers, ha vist canviar el món. La diferència és que ell ho ha viscut tot en forma de marxandatge.</p>
+<h2 class="shout">La meva vida de boomer</h2>
+<p class="lead">Vaig néixer el 20 de gener de 1958, a la revista Pulgarcito. Soc un boomer de cap a peus, i les meves coses ho demostren.</p>
 <details class="mes"><summary><span class="o">Llegir més</span><span class="c">Amagar</span></summary><div class="fons">
-<p>Cada objecte del museu és fill del seu temps. Les calcomanies i els cromos dels anys seixanta, la revista que es comprava cada setmana al quiosc, els bolígrafs per anar a escola, les cintes de vídeo, les pel·lícules, els videojocs i, ara, fins i tot les monedes.</p>
-<p>Seguint Mortadelo es pot seguir la vida d'una generació: com jugàvem, com llegíem, què miràvem a la tele i què portàvem a la motxilla. Per això aquest apartat va endavant en el temps, com un àlbum de records.</p>
+<p>Cada objecte de casa és fill del seu temps. Les calcomanies i els cromos dels anys seixanta, la revista que es comprava cada setmana al quiosc, els bolígrafs per anar a escola, les cintes de vídeo, les pel·lícules, els videojocs i, ara, fins i tot les monedes.</p>
+<p>Si em segueixes a mi, segueixes la vida de tota una generació: com jugàveu, com llegíeu, què miràveu a la tele i què portàveu a la motxilla. Per això aquest apartat va endavant en el temps, com un àlbum de records.</p>
 </div></details>
 <div class="tira">
-<div><img src="img/calcomanies-pamies.jpg" alt="Full de calcomanies amb personatges de Bruguera" loading="lazy"><span class="cap"><span class="yr">1960</span><b>Les calcomanies</b>El primer marxandatge que es coneix: un full de calcomanies de regal.</span></div>
-<div><img src="img/calendari-1967.jpg" alt="Calendari de Bruguera de 1967 amb Mortadelo i Filemón" loading="lazy"><span class="cap"><span class="yr">1967</span><b>El calendari de casa</b>Quan el calendari de la cuina també era un còmic.</span></div>
-<div><img src="img/revista-mortadelo.jpg" alt="Números de la revista Mortadelo" loading="lazy"><span class="cap"><span class="yr">1970</span><b>La revista del quiosc</b>Cada setmana, un número nou de la revista Mortadelo.</span></div>
-<div><img src="img/karko-bolin.jpg" alt="Bolígrafs en forma de Mortadelo i Filemón al blíster" loading="lazy"><span class="cap"><span class="yr">1971</span><b>Cap a l'escola</b>Bolígrafs amb forma de Mortadelo, anunciats per la tele.</span></div>
-<div><img src="img/sala/t/sala-04.jpg" alt="Cartells de les pel·lícules de Mortadelo i Filemón" loading="lazy"><span class="cap"><span class="yr">2003</span><b>Al cinema</b>Mortadelo i Filemón fan el salt a la pantalla gran.</span></div>
-<div><img src="img/moneda-fnmt.jpg" alt="Moneda d'1,5 euros amb Mortadelo" loading="lazy"><span class="cap"><span class="yr">2026</span><b>A la cartera</b>Mortadelo arriba fins i tot a les monedes.</span></div>
+<div><img src="img/calcomanies-pamies.jpg" alt="Full de calcomanies amb personatges de Bruguera" loading="lazy"><span class="cap"><span class="yr">1960</span><b>Les calcomanies</b>El meu primer marxandatge: un full de calcomanies de regal. Tenia dos anys i ja enganxava!</span></div>
+<div><img src="img/calendari-1967.jpg" alt="Calendari de 1967 amb Mortadelo i Filemón" loading="lazy"><span class="cap"><span class="yr">1967</span><b>El calendari de casa</b>Penjat a la cuina de mitja Espanya. Jo hi marcava els dies de cobrar, que eren pocs.</span></div>
+<div><img src="img/revista-mortadelo.jpg" alt="Números de la revista Mortadelo" loading="lazy"><span class="cap"><span class="yr">1970</span><b>La meva revista</b>Vaig tenir revista pròpia! Cada setmana, un número nou al quiosc.</span></div>
+<div><img src="img/karko-bolin.jpg" alt="Bolígrafs en forma de Mortadelo i Filemón al blíster" loading="lazy"><span class="cap"><span class="yr">1971</span><b>Cap a l'escola</b>Bolígrafs amb la meva cara per anar a escola. Els anunciaven per la tele!</span></div>
+<div><img src="img/sala/t/sala-04.jpg" alt="Cartells de les pel·lícules de Mortadelo i Filemón" loading="lazy"><span class="cap"><span class="yr">2003</span><b>Al cinema</b>Vaig fer el salt a la pantalla gran. Encara no m'ho crec.</span></div>
+<div><img src="img/moneda-fnmt.jpg" alt="Moneda d'1,5 euros amb Mortadelo" loading="lazy"><span class="cap"><span class="yr">2026</span><b>A la cartera</b>M'han posat en una moneda. Ara sí que valc alguna cosa!</span></div>
 </div>
 </div></section>
 
 <!-- 3 · UNA COL·LECCIÓ DE COL·LECCIONS -->
 <section id="col" class="band"><div class="wrap">
 <h2 class="shout">Una col·lecció de col·leccions</h2>
-<p class="lead">Pins, clauers, tazos, bitllets, cromos… El museu no és una sola col·lecció: en són moltes, i cadascuna té la seva història.</p>
+<p class="lead">El Filemón diu que tinc síndrome de Diògenes. Jo dic que no tinc una col·lecció: en tinc moltes, i cadascuna té la seva història.</p>
 <details class="mes"><summary><span class="o">Llegir més</span><span class="c">Amagar</span></summary><div class="fons">
-<p>Cada vitrina guarda una col·lecció diferent. N'hi ha de petites, de les que es completaven a grapats al pati de l'escola, i n'hi ha d'insòlites, de les que costa de creure que existeixin.</p>
+<p>Cada vitrina en guarda una. N'hi ha de petites, de les que es completaven a grapats al pati de l'escola, i n'hi ha d'insòlites, de les que costa de creure que existeixin.</p>
 <ul class="chips"><li>Pins</li><li>Clauers</li><li>Tasses</li><li>Tazos</li><li>Bitllets</li><li>Segells</li><li>Peluixos</li><li>Pòsters</li><li>Pegats</li><li>Enganxines</li><li>Cromos</li><li>Figures</li><li>Monedes</li><li>…i moltes més</li></ul>
 </div></details>
 <div class="tira">
-<div><img src="img/sala/t/sala-07.jpg" alt="Vitrines amb clauers, pins, tazos i bitllets" loading="lazy"><span class="cap"><b>Clauers, pins i tazos</b>Petites peces que es col·leccionaven a grapats.</span></div>
-<div><img src="img/sala/t/sala-08.jpg" alt="Vitrines plenes de figures i joguines" loading="lazy"><span class="cap"><b>Figures i joguines</b>De tots els materials, mides i èpoques.</span></div>
-<div><img src="img/clever-smart.jpg" alt="Revistes alemanyes Clever und Smart" loading="lazy"><span class="cap"><b>Revistes de tot el món</b>Mortadelo i Filemón en 25 llengües.</span></div>
+<div><img src="img/sala/t/sala-07.jpg" alt="Vitrines amb clauers, pins, tazos i bitllets" loading="lazy"><span class="cap"><b>Clauers, pins i tazos</b>Petites peces que es col·leccionaven a grapats al pati de l'escola.</span></div>
+<div><img src="img/sala/t/sala-08.jpg" alt="Vitrines plenes de figures i joguines" loading="lazy"><span class="cap"><b>Figures i joguines</b>De tots els materials, de totes les mides i de totes les èpoques.</span></div>
+<div><img src="img/clever-smart.jpg" alt="Revistes alemanyes Clever und Smart" loading="lazy"><span class="cap"><b>Revistes de tot el món</b>Parlo 25 idiomes. Bé, les meves revistes els parlen.</span></div>
 <div><img src="img/calcomanies-pamies.jpg" alt="Full de calcomanies" loading="lazy"><span class="cap"><b>Calcomanies i cromos</b>Per enganxar, canviar i completar.</span></div>
-<div><img src="img/moneda-fnmt.jpg" alt="Moneda de Mortadelo" loading="lazy"><span class="cap"><b>Monedes</b>La sèrie completa de personatges d'Ibáñez.</span></div>
-<div><img src="img/sala/t/sala-12.jpg" alt="Ninots de Mortadelo i revistes" loading="lazy"><span class="cap"><b>Ninots</b>Mortadelos de totes les mides.</span></div>
+<div><img src="img/moneda-fnmt.jpg" alt="Moneda de Mortadelo" loading="lazy"><span class="cap"><b>Monedes</b>La sèrie completa, amb tota la colla.</span></div>
+<div><img src="img/sala/t/sala-12.jpg" alt="Ninots de Mortadelo i revistes" loading="lazy"><span class="cap"><b>Ninots</b>Jo, en totes les mides. Una mica de narcisisme, ho reconec.</span></div>
 </div>
 </div></section>
 
 <!-- 4 · EL MURAL -->
 <section id="mural" class="band"><div class="wrap">
-<h2>El mural de Mortadelo</h2>
-<p class="lead">Des del setembre de 2026, una paret de Cassà de la Selva és una festa major pintada amb els personatges de Francisco Ibáñez.</p>
+<h2>El meu mural</h2>
+<p class="lead">Des del setembre de 2026, una paret de Cassà de la Selva és una festa major amb tota la colla. Quan hi passo per davant, em saludo.</p>
 <details class="mes"><summary><span class="o">Llegir més</span><span class="c">Amagar</span></summary><div class="fons">
-<p>El mural és obra del grafiter Werens. És el primer mural de gran format de Mortadelo i Filemón amb llicència oficial de l'editorial a tot l'Estat. La Mortadelo's Band toca pel carrer i cada racó amaga un personatge o una picada d'ullet al poble.</p>
+<p>Me'l va pintar el grafiter Werens, i és el primer mural de gran format nostre amb llicència oficial de l'editorial a tot l'Estat. Hi surto tocant el violí amb la Mortadelo's Band, i a cada racó hi ha un company o una picada d'ullet al poble.</p>
 <dl>
 <dt>Autor</dt><dd>Werens</dd>
-<dt>Inauguració</dt><dd>19 de setembre de 2026, amb Núria Ibáñez</dd>
+<dt>Inauguració</dt><dd>19 de setembre de 2026, amb la Núria Ibáñez</dd>
 <dt>Ruta</dt><dd>Forma part de la ruta d'art urbà de Cassà</dd>
 </dl>
 </div></details>
 <div class="tira">
-<div><img src="img/mural/t/mural-01.jpg" alt="El mural de Mortadelo i Filemón sencer, amb la Mortadelo's Band tocant en un carrer de Cassà" loading="lazy"><span class="cap"><b>El mural sencer</b>Tota la colla, de festa major.</span></div>
-<div><img src="img/mural/t/mural-02.jpg" alt="Detall del mural: l'Ofèlia canta, Mortadelo toca el violí i Filemón la tuba" loading="lazy"><span class="cap"><b>La Mortadelo's Band</b>L'Ofèlia canta i els agents toquen.</span></div>
-<div><img src="img/mural/t/mural-03.jpg" alt="Detall del mural: dos nens dibuixen a terra amb guix" loading="lazy"><span class="cap"><b>Els petits detalls</b>Cada racó amaga una sorpresa.</span></div>
-<div><img src="img/mural/t/mural-06.jpg" alt="Detall del mural: taps de suro que ballen i Rompetechos al carrer" loading="lazy"><span class="cap"><b>Picades d'ullet</b>Els taps de suro, un homenatge al poble.</span></div>
-<div><img src="img/mural/t/mural-04.jpg" alt="El mural a mig pintar" loading="lazy"><span class="cap"><b>Mentre es pintava</b>El mural, pas a pas.</span></div>
-<div><img src="img/mural-werens.jpg" alt="Disseny del mural de Werens" loading="lazy"><span class="cap"><b>El disseny</b>L'esbós d'on va sortir tot.</span></div>
+<div><img src="img/mural/t/mural-01.jpg" alt="El mural de Mortadelo i Filemón sencer, amb la colla tocant en un carrer de Cassà" loading="lazy"><span class="cap"><b>El mural sencer</b>Tota la colla, de festa major.</span></div>
+<div><img src="img/mural/t/mural-02.jpg" alt="Detall del mural: l'Ofèlia canta, Mortadelo toca el violí i Filemón la tuba" loading="lazy"><span class="cap"><b>La Mortadelo's Band</b>L'Ofèlia canta i nosaltres toquem. Més o menys.</span></div>
+<div><img src="img/mural/t/mural-03.jpg" alt="Detall del mural: dos nens dibuixen a terra amb guix" loading="lazy"><span class="cap"><b>Els petits detalls</b>Cada racó amaga una sorpresa. Busca-les totes!</span></div>
+<div><img src="img/mural/t/mural-06.jpg" alt="Detall del mural: taps de suro que ballen" loading="lazy"><span class="cap"><b>Picades d'ullet</b>Els taps de suro, perquè Cassà és terra de suro.</span></div>
+<div><img src="img/mural/t/mural-04.jpg" alt="El mural a mig pintar" loading="lazy"><span class="cap"><b>Mentre em pintaven</b>Quantes hores posant! Ni a la T.I.A. em fan treballar tant.</span></div>
 </div>
 </div></section>
 
 <!-- 5 · SABIES QUE…? -->
 <section id="sabies" class="band"><div class="wrap">
 <h2>Sabies que…?</h2>
-<p class="lead">Curiositats de Mortadelo, de Filemón i del seu creador, explicades per a tothom.</p>
+<p class="lead">Coses meves, dels meus companys i del meu pare que potser no sabies.</p>
 <details class="mes"><summary><span class="o">Llegir més</span><span class="c">Amagar</span></summary><div class="fons">
-<p>Aquí hi anirem afegint curiositats sobre els personatges, sobre el que han representat i sobre Francisco Ibáñez: com van néixer, com es diuen a cada país, quins altres personatges va crear Ibáñez i què explicava ell mateix a les entrevistes. Cada curiositat anirà acompanyada d'una peça del museu.</p>
+<p>Aquí hi aniré afegint curiositats: com vam néixer, com ens diuen a cada país, quins altres personatges va crear el meu pare i què explicava ell a les entrevistes. Cada curiositat anirà acompanyada d'una peça de casa.</p>
 </div></details>
 <div class="tira">
-<div class="fet"><span class="q">?</span><p>Mortadelo va aparèixer per primer cop el <b>20 de gener de 1958</b>, al número 1394 de la revista <i>Pulgarcito</i>.</p></div>
-<div class="fet"><span class="q">?</span><p>Al principi no eren espies: tenien una <b>agència d'informació</b>. La T.I.A. no va arribar fins al 1969, amb <i>El sulfato atómico</i>.</p></div>
-<div class="fet"><span class="q">?</span><p>A Alemanya es diuen <b>Clever &amp; Smart</b>; a Holanda, <b>Paling en Ko</b>, i a Finlàndia, <b>Älli ja Tälli</b>.</p><img src="img/clever-smart.jpg" alt="Revistes alemanyes Clever und Smart" loading="lazy"></div>
-<div class="fet"><span class="q">?</span><p><b>Francisco Ibáñez</b> (Barcelona, 1936 – 2023) va dibuixar Mortadelo i Filemón durant més de 65 anys.</p></div>
-<div class="fet"><span class="q">?</span><p>L'últim invent del professor Bacterio és el <b>Zapatòfon 2.0</b>: una sabata amb un mòbil a la sola.</p><img src="img/zapatofon.jpg" alt="El Zapatòfon 2.0" loading="lazy"></div>
+<div class="fet"><span class="q">?</span><p>Vaig sortir per primer cop el <b>20 de gener de 1958</b>, al número 1394 de la revista <i>Pulgarcito</i>.</p></div>
+<div class="fet"><span class="q">?</span><p>Al principi el Filemón i jo no érem espies: teníem una <b>agència d'informació</b>. A la T.I.A. no hi vam entrar fins al 1969, amb <i>El sulfato atómico</i>.</p></div>
+<div class="fet"><span class="q">?</span><p>A Alemanya ens diuen <b>Clever &amp; Smart</b>; a Holanda, <b>Paling en Ko</b>, i a Finlàndia, <b>Älli ja Tälli</b>.</p><img src="img/clever-smart.jpg" alt="Revistes alemanyes Clever und Smart" loading="lazy"></div>
+<div class="fet"><span class="q">?</span><p>El meu pare, <b>Francisco Ibáñez</b> (Barcelona, 1936 – 2023), em va dibuixar durant més de 65 anys.</p></div>
+<div class="fet"><span class="q">?</span><p>L'últim invent del Bacterio és el <b>Zapatòfon 2.0</b>: una sabata amb un mòbil a la sola. Com sempre, el conillet d'índies soc jo.</p><img src="img/zapatofon.jpg" alt="El Zapatòfon 2.0" loading="lazy"></div>
 </div>
 </div></section>
 
 <!-- 6 · VISITES -->
 <section id="visites" class="band"><div class="wrap">
-<h2>Com visitar el museu</h2>
-<p class="lead">El museu es visita amb cita prèvia i l'entrada és gratuïta.</p>
+<h2>Vine a veure'm</h2>
+<p class="lead">Casa meva està oberta a tothom i l'entrada és gratuïta. Només et demano que avisis abans: no vull que m'enxampis en pijama.</p>
 <div class="cols">
 <div>
-<p>El museu és una col·lecció particular. Escriu-nos i quedarem.</p>
 <ol class="steps">
-<li><b>1</b><span>Escriu-nos dient quin dia t'aniria bé i quantes persones sereu.</span></li>
-<li><b>2</b><span>Et respondrem per acordar el dia i l'hora.</span></li>
-<li><b>3</b><span>Quan la visita estigui confirmada, et donarem l'adreça i el dia et farem de guia.</span></li>
+<li><b>1</b><span>Escriu-me dient quin dia t'aniria bé i quants sereu.</span></li>
+<li><b>2</b><span>Et respondré per acordar el dia i l'hora.</span></li>
+<li><b>3</b><span>Quan estigui confirmat, et donaré l'adreça. Sí, és secreta: coses d'agent.</span></li>
 </ol>
-<p>Escriu a:</p>
+<p>Escriu-me a:</p>
 <p class="mail">info@museumortadelo.com</p>
 </div>
 <form id="f" novalidate>
@@ -328,6 +340,9 @@ document.querySelectorAll('.tira').forEach(t=>{
   a.disabled=t.scrollLeft<=2;b.disabled=t.scrollLeft>=max-2;g.style.display=max>2?'':'none'};
  t.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();setTimeout(upd,600);
 });
+// Les fotos no s'amplien ni es descarreguen amb el botó dret
+addEventListener('contextmenu',e=>{if(e.target.closest('img,.tira,figure'))e.preventDefault()});
+addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
 // Xifres des de dades.json
 fetch('dades.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>document.querySelectorAll('[data-k]').forEach(el=>{const v=d[el.dataset.k];if(typeof v==='number')el.textContent=v.toLocaleString('ca-ES')})).catch(()=>{});
 // Formulari de visites
@@ -335,7 +350,7 @@ const f=document.getElementById('f'),out=document.getElementById('out'),txt=docu
 const v=id=>document.getElementById(id).value.trim();
 f.addEventListener('submit',e=>{e.preventDefault();const d=v('dia');let dt='';
  if(d){const [y,m,dd]=d.split('-').map(Number);dt=new Date(y,m-1,dd).toLocaleDateString('ca-ES',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
- const body=`Hola,\n\nM'agradaria visitar el Museu Mortadelo.\n\nNom: ${v('nom')||'—'}\nCorreu: ${v('correu')||'—'}\nDia que m'aniria bé: ${dt||'flexible'}\nNombre de persones: ${v('persones')||'—'}\n\n${v('missatge')}\n\nGràcies!`;
+ const body=`Hola, Mortadelo!\n\nM'agradaria venir a veure't al museu.\n\nNom: ${v('nom')||'—'}\nCorreu: ${v('correu')||'—'}\nDia que m'aniria bé: ${dt||'flexible'}\nNombre de persones: ${v('persones')||'—'}\n\n${v('missatge')}\n\nGràcies!`;
  txt.textContent=body;mt.href='mailto:info@museumortadelo.com?subject='+encodeURIComponent('Visita al Museu Mortadelo')+'&body='+encodeURIComponent(body);out.style.display='block'});
 }
 </script>
