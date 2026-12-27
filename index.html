@@ -49,7 +49,7 @@ nav .wrap{padding:8px max(4vw,10px) 10px}
 .tira.retrats > *{flex-basis:min(62%,260px)}.tira.retrats img{aspect-ratio:3/4}
 .tira.videos > *{flex-basis:min(86%,420px)}
 .vid{display:grid;place-items:center;align-content:center;aspect-ratio:16/9;background:#141414;color:#fff;font-size:44px;line-height:1}.vid small{font-size:14px;font-weight:800;margin-top:8px;opacity:.8}
-.vid iframe{width:100%;height:100%;border:0}
+.vid video{width:100%;height:100%;object-fit:contain;background:#000;display:block}
 .pend{display:grid;place-items:center;aspect-ratio:3/4;background:repeating-linear-gradient(45deg,#eee 0 14px,#ddd 14px 28px);font-weight:800;color:#666}
 img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;pointer-events:none}
 .tira .cap{padding:10px 14px 14px;font-size:15px;line-height:1.45}
@@ -296,7 +296,7 @@ footer p{margin:0;font-size:14px;max-width:40em}
 <h3 class="sub">El procés de creació</h3>
 <p class="lead">Dies d'esprais, bastides i curiosos. I la festa de la inauguració, amb la Núria.</p>
 <div class="tira videos">
-<div><span class="vid">▶<small>Vídeo en camí</small></span><span class="cap"><b>La festa del mural</b>La presentació, el 19 de setembre de 2026.</span></div>
+<div><span class="vid"><video src="video/inauguracio-mural.mp4" poster="video/inauguracio-mural.jpg" controls playsinline preload="metadata" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture disableremoteplayback></video></span><span class="cap"><b>La festa del mural</b>La presentació, el 19 de setembre de 2026.</span></div>
 <div><img src="img/mural/t/mural-04.jpg" alt="El mural a mig pintar"><span class="cap"><b>Mentre em pintaven</b>Quantes hores posant! Ni a la T.I.A. em fan treballar tant.</span></div>
 </div>
 
@@ -378,7 +378,7 @@ document.querySelectorAll('.tira').forEach(t=>{
  t.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();setTimeout(upd,600);
 });
 // Les fotos no s'amplien ni es descarreguen amb el botó dret
-addEventListener('contextmenu',e=>{if(e.target.closest('img,.tira,figure'))e.preventDefault()});
+addEventListener('contextmenu',e=>{if(e.target.closest('img,video,.tira,figure'))e.preventDefault()});
 addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
 // Xifres des de dades.json
 fetch('dades.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>document.querySelectorAll('[data-k]').forEach(el=>{const v=d[el.dataset.k];if(typeof v==='number')el.textContent=v.toLocaleString('ca-ES')})).catch(()=>{});
