@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <title>Museu Mortadelo</title>
 <meta name="claude:search" content="Web d'un museu particular de Mortadelo i Filemón: sis apartats, cadascun amb un color de Bruguera (verd, negre, groc, vermell, blau i blanc), amb pestanyes fixes de colors i tires de fotos horitzontals.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Patrick+Hand&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--y:#FEDD00;--r:#EE2737;--g:#00AD6F;--b:#00A3E0;--k:#141414;--w:#ffffff}
 *{box-sizing:border-box;min-width:0}
@@ -31,8 +32,8 @@ p{margin:0 0 1em}
 .proto{background:var(--k);color:#fff;font-size:13px;text-align:center;padding:5px 16px}
 nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:4px solid var(--k)}
 nav .wrap{padding:8px max(4vw,10px) 10px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;padding:2px 4px 4px 2px}
-.tabs a{text-decoration:none;font-weight:800;font-size:15px;padding:7px 14px;border:3px solid var(--k);border-radius:10px;box-shadow:3px 3px 0 var(--k);transition:transform .15s}
+.tabs{display:flex;flex-wrap:wrap;gap:7px;padding:2px 4px 4px 2px}
+.tabs a{text-decoration:none;font-weight:800;font-size:14px;padding:6px 11px;border:3px solid var(--k);border-radius:10px;box-shadow:3px 3px 0 var(--k);transition:transform .15s}
 .tabs a.on{transform:translateY(-2px);box-shadow:3px 5px 0 var(--k);outline:3px solid var(--k);outline-offset:2px}
 @media(max-width:899px){.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.tabs a{display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;line-height:1.15;padding:5px 4px;min-height:44px;border-width:2px;box-shadow:2px 2px 0 var(--k)}.tabs a.on{outline-width:2px}}
 .t-museu{background:var(--g);color:var(--k)}
@@ -82,6 +83,10 @@ details.mes .fons{padding-top:16px}
 /* 1 · Museu (verd) */
 #museu{background:var(--g);color:var(--k)}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:clamp(32px,5vw,56px)}
+.marca{display:flex;align-items:center;gap:clamp(12px,2.5vw,24px);margin:0 0 18px}
+.logo{margin:0;flex:0 1 440px;min-width:0;background:#fff;border:3px solid var(--k);border-radius:16px;box-shadow:5px 5px 0 var(--k);padding:clamp(8px,1.6vw,14px) clamp(10px,2vw,18px)}.logo svg{display:block;width:100%;height:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lloc{margin:0;flex:none;font-weight:800;font-size:clamp(14px,1.8vw,18px);line-height:1.25;border-left:3px solid var(--k);padding-left:clamp(10px,2vw,16px)}
 .hero h1{font-size:clamp(54px,10vw,112px);margin-bottom:.15em}
 .hero p{font-size:clamp(18px,2vw,21px);max-width:34em}
 .tag{display:inline-block;background:var(--k);color:#fff;font-weight:800;padding:4px 12px;border-radius:6px;margin-bottom:16px;font-size:15px}
@@ -165,8 +170,26 @@ footer p{margin:0;font-size:14px;max-width:40em}
 <section id="museu" class="band"><div class="wrap">
 <div class="hero">
 <div>
-<span class="tag">Cassà de la Selva · Gironès</span>
-<h1 class="shout">Museu Mortadelo</h1>
+<div class="marca">
+<h1 class="logo"><span class="vh">Museu Mortadelo</span>
+<svg viewBox="12 122 616 156" role="img" aria-hidden="true" focusable="false" font-family="'Patrick Hand', 'Comic Sans MS', sans-serif" font-size="98" fill="#141414">
+<defs><clipPath id="lg-t"><rect x="0" y="0" width="660" height="200"/></clipPath><clipPath id="lg-b"><rect x="0" y="200" width="660" height="200"/></clipPath></defs>
+<g transform="translate(0 -5)" clip-path="url(#lg-t)">
+<line x1="116" y1="200" x2="148" y2="200" stroke="#141414" stroke-width="12"/>
+<ellipse cx="70" cy="200" rx="46" ry="62" fill="#fff" stroke="#141414" stroke-width="15"/>
+<ellipse cx="194" cy="200" rx="46" ry="62" fill="#fff" stroke="#141414" stroke-width="15"/>
+<text x="249" y="200">USEU</text>
+</g>
+<g transform="translate(0 5)" clip-path="url(#lg-b)">
+<line x1="116" y1="200" x2="148" y2="200" stroke="#141414" stroke-width="12"/>
+<ellipse cx="70" cy="200" rx="46" ry="62" fill="#fff" stroke="#141414" stroke-width="15"/>
+<ellipse cx="194" cy="200" rx="46" ry="62" fill="#fff" stroke="#141414" stroke-width="15"/>
+<text x="249" y="265.7">ORTADELO</text>
+</g>
+<circle cx="70" cy="200" r="15"/><circle cx="194" cy="200" r="15"/>
+</svg></h1>
+<p class="lloc">Cassà de la Selva<br>Gironès</p>
+</div>
 <p class="lead">Hola! Soc en Mortadelo. Des que el meu pare, Francisco Ibáñez, ens va deixar, he plegat de la Pensió El Calvario i m'he instal·lat aquí. Passa, que t'ensenyo casa meva!</p>
 <a class="btn" href="#visites">Vine a veure'm</a><span class="free">Entrada gratuïta</span>
 </div>
