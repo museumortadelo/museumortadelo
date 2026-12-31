@@ -417,7 +417,7 @@ fetch('https://museumortadelo.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?
   const n=parseInt(String(d.count).replace(/\D/g,''),10);
   if(!n)return;
   el.innerHTML='';
-  el.append('La web ha tingut ');
+  el.append('Aquesta web ha tingut ');
   const b=document.createElement('b');b.textContent=n.toLocaleString('ca-ES');el.append(b);
   el.append(n===1?' visita':' visites');
   el.hidden=false;
